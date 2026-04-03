@@ -1,16 +1,49 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Piyush Chaudhari</h1>
+<h3 align="center">Full Stack Developer | IT Student | Passionate about Web Development</h3>
 
-<!--
-**piyushchaudhari31/piyushchaudhari31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💻 About Me
+- 💡 I enjoy building real-world projects  
+- 🌱 Currently learning **Data Structures & Algorithms using JavaScript**  
+- 🚀 Focused on becoming a Full Stack Developer  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌟 Projects
+
+### 🎵 Musify (Spotify Clone)  
+MERN Stack music streaming app where users can listen to songs and artists can upload music  
+🔗 https://piyushchaudhari-musify.onrender.com  
+
+---
+
+### 📝 Blogger Platform  
+Full Stack blogging website where users can read and explore blog posts  
+🔗 https://piyushchaudhari-blogger.onrender.com  
+
+---
+
+### 📺 ShowTube (YouTube Clone)  
+Full Stack video streaming platform where users can browse and watch videos  
+🔗 https://piyushchaudhari-showtube.onrender.com  
+
+---
+
+## 🛠️ Tech Stack
+C | C++ | Java | JavaScript | HTML | CSS | React | Node.js | Express | MongoDB  
+
+---
+
+## 📫 Contact Me
+- 📧 Email: mrpiyushchaudhari2006@gmail.com  
+- 🔗 LinkedIn: https://linkedin.com/in/piyush-chaudhari31  
+- 📸 Instagram: https://instagram.com/mr_piyush.31  
+- 💻 LeetCode: https://leetcode.com/u/chaudharipiyush/  
+
+---
+
+## 📄 Resume
+🔗 https://drive.google.com/file/d/11r3ORVrBAoSEeC-j-csUYMFDPM9daNVT/view?usp=sharing  
+
+---
