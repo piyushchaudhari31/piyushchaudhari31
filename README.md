@@ -29,9 +29,13 @@ Full Stack video streaming platform where users can browse and watch videos
 🔗 https://piyushchaudhari-showtube.onrender.com  
 
 ---
-
 ## 🛠️ Tech Stack
-C | C++ | Java | JavaScript | HTML | CSS | React | Node.js | Express | MongoDB  
+
+**Programming Languages :** C, C++, Java, JavaScript  
+**Frontend :** HTML5, CSS3, React.js  
+**Backend :** Node.js, Express.js  
+**Database :** MongoDB  
+**Tools & Technologies :** Git, GitHub, REST APIs, VS Code, Postman  
 
 ---
 
